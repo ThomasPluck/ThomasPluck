@@ -1,4 +1,4 @@
-Currently 🎉funemployed🥳 and building Dhammadāna Commons for your classical Indo-Aryan educational needs and other volunteer projects.
+Currently 🎉funemployed🥳, building volunteer projects that are interesting for a change.
 
 ### 📬 Contact
 
